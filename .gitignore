@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.mcp-auth/
+node_modules/
+*.pem
+*.key

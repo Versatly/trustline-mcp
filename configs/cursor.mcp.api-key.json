@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "trustline": {
+      "url": "https://trustline.app/api/mcp",
+      "headers": {
+        "Authorization": "Bearer tlk_..."
+      }
+    }
+  }
+}

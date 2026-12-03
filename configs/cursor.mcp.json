@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "trustline": {
+      "url": "https://trustline.app/api/mcp"
+    }
+  }
+}

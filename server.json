@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Versatly/trustline-sign",
+  "title": "Trustline Sign",
+  "description": "E-signature MCP server: agents send contracts, people sign on their phone.",
+  "version": "0.1.1",
+  "websiteUrl": "https://trustline.app/docs/agents",
+  "repository": {
+    "url": "https://github.com/Versatly/trustline-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://trustline.app/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trustline.app/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token: a Trustline OAuth access token or an API key (tlk_...). OAuth clients can omit this and follow the 401 WWW-Authenticate resource metadata instead.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

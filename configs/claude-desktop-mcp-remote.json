@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "trustline": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@0.17.4",
+        "https://trustline.app/api/mcp",
+        "--transport",
+        "http-only"
+      ]
+    }
+  }
+}
