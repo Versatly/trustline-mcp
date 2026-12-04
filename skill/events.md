@@ -55,7 +55,7 @@ Header `Mcp-Name: envelope.lifecycle`. Optional params: `maxAgeMs`, `maxEvents` 
 ```
 
 - `data`: `{envelopeId, title, status, at, signer?:{email,name}, event?}`. `event` (the type name) is only on `envelope.lifecycle`.
-- `eventId` is `<envelope id>.<seq>`: stable, use it to deduplicate.
+- `eventId` is `<document id>.<seq>`: stable, use it to deduplicate.
 - Cursors: `null` starts from now. Pass back the returned `cursor` on the next call, after `nextPollMs`. `hasMore: true`: call again at once. `truncated: true`: older events fell outside the replay window and were skipped; check `tl_read status`.
 
 ## Push (`events/stream`)
