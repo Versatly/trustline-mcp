@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "trustline-sign",
+  "version": "0.1.1",
+  "description": "E-signature for AI agents and people: send a contract over MCP, the signer signs on their phone, and every document ends with an audit certificate.",
+  "author": {
+    "name": "Versatly",
+    "url": "https://trustline.app"
+  },
+  "homepage": "https://trustline.app/docs/agents",
+  "repository": "https://github.com/Versatly/trustline-mcp",
+  "license": "MIT",
+  "keywords": ["e-signature", "contracts", "mcp", "agents", "documents"]
+}

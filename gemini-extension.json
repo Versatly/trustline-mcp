@@ -1,0 +1,10 @@
+{
+  "name": "trustline-sign",
+  "version": "0.1.1",
+  "description": "E-signature for AI agents and people: an agent sends a contract over MCP, the signer signs on their phone, and every document ends with an audit certificate.",
+  "mcpServers": {
+    "trustline": {
+      "url": "https://trustline.app/api/mcp"
+    }
+  }
+}

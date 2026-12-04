@@ -2,7 +2,7 @@
 
 Hosted [Model Context Protocol](https://modelcontextprotocol.io/) server for [Trustline Sign](https://trustline.app): e-signature for AI agents and people.
 
-Your agent sends a contract over MCP. The signer opens a link and signs on their phone or computer. Every envelope ends with a signed PDF and an audit certificate. This repository documents the public remote server. There is nothing to install for clients that speak Streamable HTTP and OAuth.
+Your agent sends a contract over MCP. The signer opens a link and signs on their phone or computer. Every document ends with a signed PDF and an audit certificate. This repository documents the public remote server. There is nothing to install for clients that speak Streamable HTTP and OAuth.
 
 **Endpoint:** `https://trustline.app/api/mcp`  
 **Transport:** Streamable HTTP  
@@ -20,11 +20,11 @@ Six tools, split by what they do so a client can ask before anything is sent or 
 
 | Tool | What it does |
 | --- | --- |
-| `tl_create` | Create and send an envelope, upload a document, send from a template, or add a webhook. |
+| `tl_create` | Create and send a document, upload a document, send from a template, or add a webhook. |
 | `tl_read` | Status, lists, the audit trail, account, templates, hooks, and download links for the signed PDF and certificate. |
 | `tl_send` | Send a draft, ask a person to approve it, remind a signer, or test a webhook. |
 | `tl_update` | Change a draft: title, signers, fields, the invoice link, or approval. |
-| `tl_delete` | Void an envelope or remove a webhook. |
+| `tl_delete` | Void a document or remove a webhook. |
 | `tl_help` | List every operation, or the arguments of one, when your agent needs them. |
 
 The same operations are available over REST at `https://trustline.app/api/v1`.
