@@ -1,5 +1,7 @@
 # Trustline Sign MCP
 
+[![Trustline Sign MCP MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/Versatly/trustline-mcp/badges/card.svg)](https://glama.ai/mcp/servers/Versatly/trustline-mcp)
+
 Hosted [Model Context Protocol](https://modelcontextprotocol.io/) server for [Trustline Sign](https://trustline.app): e-signature for AI agents and people.
 
 Your agent sends a contract over MCP. The signer opens a link and signs on their phone or computer. Every document ends with a signed PDF and an audit certificate. This repository documents the public remote server. There is nothing to install for clients that speak Streamable HTTP and OAuth.
