@@ -4,6 +4,8 @@
 
 Hosted [Model Context Protocol](https://modelcontextprotocol.io/) server for [Trustline Sign](https://trustline.app): e-signature for AI agents and people.
 
+Agent-first e-signature: hosted MCP server, REST API and CLI. Flat $9/$19/$49 a month, unlimited documents, agents free. Tamper-evident audit trail.
+
 Your agent sends a contract over MCP. The signer opens a link and signs on their phone or computer. Every document ends with a signed PDF and an audit certificate. This repository documents the public remote server. There is nothing to install for clients that speak Streamable HTTP and OAuth.
 
 **Endpoint:** `https://trustline.app/api/mcp`  
