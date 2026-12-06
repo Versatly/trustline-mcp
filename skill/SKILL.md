@@ -34,6 +34,6 @@ MCP over Streamable HTTP: `https://trustline.app/api/mcp`, nothing to install. E
 
 - To get paid, attach the sender's own invoice link (Team or Operator plan): [invoice.md](invoice.md). Never promise that Trustline takes a payment.
 - Only a human can approve (when `approval:true`) or change plans. Never ask the user for their dashboard session.
-- Errors come back as `{error, msg}`. `plan_limit` means upgrade; `invalid_state` means the envelope moved on (check `status`).
+- Errors come back as `{error, msg}`. `plan_limit` means upgrade; `invalid_state` means the document moved on (check `status`).
 - Don't poll status faster than once a minute. On MCP 2026-07-28 use events: [events.md](events.md). Otherwise webhooks: [webhooks.md](webhooks.md).
 - Reuse documents with templates: [templates.md](templates.md).

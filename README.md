@@ -171,6 +171,10 @@ A copy is in [`configs/claude-desktop-mcp-remote.json`](configs/claude-desktop-m
 - Security: [trustline.app/security](https://trustline.app/security)
 - Official registry search: [io.github.Versatly/trustline-sign](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Versatly/trustline-sign)
 
+## Checks
+
+Run `node scripts/check-copy.mjs` before you push. It fails if user-facing text in this repository calls a document by its old wire name instead of "document". Wire identifiers that clients depend on (event names such as `envelope.completed`, the `envelopeId` argument, the webhook body's `envelope:{id,status}` object and `/v1/envelopes` routes) are listed in the script and stay as they are.
+
 ## License
 
 [MIT](LICENSE)
