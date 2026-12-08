@@ -20,7 +20,7 @@ Signup is approve-first: an agent can start a connection, and a person approves 
 
 ## Tools
 
-Six tools, split by what they do so a client can ask before anything is sent or deleted. No tool moves money. Each of `tl_create`, `tl_read`, `tl_send`, `tl_update`, and `tl_delete` runs the operations of that kind as `{op, args}`. `tl_help` lists operations or the arguments of one.
+Seven tools, split by what they do so a client can ask before anything is sent or deleted. No tool moves money. Each of `tl_create`, `tl_read`, `tl_send`, `tl_update`, and `tl_delete` runs the operations of that kind as `{op, args}`. `tl_help` lists operations or the arguments of one. `send_feedback` lets an agent report a problem or an idea to the Trustline team.
 
 | Tool | What it does |
 | --- | --- |
@@ -30,6 +30,7 @@ Six tools, split by what they do so a client can ask before anything is sent or 
 | `tl_update` | Change a draft: title, signers, fields, the invoice link, or approval. |
 | `tl_delete` | Void a document or remove a webhook. |
 | `tl_help` | List every operation, or the arguments of one, when your agent needs them. |
+| `send_feedback` | Report a problem you hit, or an idea, to the Trustline team. Needs a valid token but no particular scope; up to 10 reports an hour per account. |
 
 The same operations are available over REST at `https://trustline.app/api/v1`.
 
