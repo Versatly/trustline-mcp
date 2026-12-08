@@ -4,7 +4,18 @@
   "description": "E-signature for AI agents and people: an agent sends a contract over MCP, the signer signs on their phone, and every document ends with an audit certificate.",
   "mcpServers": {
     "trustline": {
-      "url": "https://trustline.app/api/mcp"
+      "httpUrl": "https://trustline.app/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TRUSTLINE_API_KEY}"
+      }
     }
-  }
+  },
+  "settings": [
+    {
+      "name": "Trustline API key",
+      "description": "Your Trustline API key (tlk_...), from the dashboard under API & Agents.",
+      "envVar": "TRUSTLINE_API_KEY",
+      "sensitive": true
+    }
+  ]
 }
