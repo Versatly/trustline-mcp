@@ -1,0 +1,22 @@
+{
+  "name": "trustline-sign",
+  "version": "0.1.1",
+  "description": "E-signature for AI agents and people via the hosted Trustline Sign MCP server at trustline.app. Send a contract from Grok, the signer signs on their phone, and every document ends with a signed PDF and an audit certificate. Sign in with a Trustline account on first connect.",
+  "author": {
+    "name": "Versatly",
+    "url": "https://trustline.app"
+  },
+  "homepage": "https://trustline.app/docs/grok",
+  "repository": "https://github.com/Versatly/trustline-mcp",
+  "license": "MIT",
+  "keywords": [
+    "trustline",
+    "trustline sign",
+    "trustline.app",
+    "trustline mcp"
+  ],
+  "skills": [
+    "./skill"
+  ],
+  "logo": "assets/icon.svg"
+}
